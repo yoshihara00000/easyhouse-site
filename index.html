@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EASY HOUSE｜空き家買います・呉市・広島県全域</title>
+  <meta name="description" content="売れない・手放せない空き家はEASY HOUSEへ。ボロ物件・他社に断られた物件も買います。広島県呉市を拠点に6年・50件以上の実績。初回相談無料・強引な営業なし。LINEでお気軽にどうぞ。">
+  <link rel="canonical" href="https://easyhouse-site.pages.dev/">
+
+  <!-- OGP -->
+  <meta property="og:title" content="EASY HOUSE｜呉市の空き家相談・DIY再生">
+  <meta property="og:description" content="広島県呉市の空き家相談はEASY HOUSEへ。6年・50件以上の再生実績。初回相談無料。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://easyhouse-site.pages.dev/">
+  <meta property="og:image" content="https://easyhouse-site.pages.dev/images/ogp.jpg">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="EASY HOUSE｜呉市の空き家相談・DIY再生">
+  <meta name="twitter:description" content="広島県呉市の空き家相談はEASY HOUSEへ。初回相談無料。">
+  <meta name="twitter:image" content="https://easyhouse-site.pages.dev/images/ogp.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="images/logo.png">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: '#1B3A6B',
+            'navy-dark': '#0F2347',
+            'navy-light': '#2A5298',
+            gold: '#C9A96E',
+            cream: '#F8F5F0',
+          },
+          fontFamily: {
+            sans: ['Noto Sans JP', 'sans-serif'],
+            serif: ['Noto Serif JP', 'serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- JSON-LD 構造化データ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "EASY HOUSE合同会社",
+    "description": "広島県呉市を拠点に空き家再生・DIYリフォームの相談を行っています。",
+    "url": "https://easyhouse-site.pages.dev/",
+    "email": "easyhouseyoshihara@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "東畑1-7-7",
+      "addressLocality": "呉市",
+      "addressRegion": "広島県",
+      "addressCountry": "JP"
+    },
+    "image": "https://easyhouse-site.pages.dev/images/logo.png"
+  }
+  </script>
+
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Noto Sans JP', sans-serif; }
+
+    /* ビフォーアフターモーダル */
+    .modal-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.85);
+      z-index: 1000;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+    }
+    .modal-overlay.active { display: flex; }
+    .modal-content {
+      background: white;
+      border-radius: 0.75rem;
+      max-width: 820px;
+      width: 100%;
+      max-height: 90vh;
+      overflow-y: auto;
+      padding: 2rem;
+      position: relative;
+    }
+    .modal-close {
+      position: absolute;
+      top: 1rem;
+      right: 1rem;
+      cursor: pointer;
+      font-size: 1.5rem;
+      color: #666;
+      background: none;
+      border: none;
+      line-height: 1;
+      padding: 0.25rem 0.5rem;
+    }
+    .modal-close:hover { color: #333; }
+
+    /* FAQアコーディオン */
+    details summary::-webkit-details-marker { display: none; }
+    details[open] .faq-icon { transform: rotate(45deg); }
+    .faq-icon { transition: transform 0.2s; }
+  </style>
+</head>
+<body class="font-sans text-gray-800">
+
+<!-- ナビゲーション -->
+<nav class="fixed top-0 w-full bg-navy/95 backdrop-blur-sm z-50 shadow-lg">
+  <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+    <div class="flex items-center gap-3">
+      <img src="images/logo.png" alt="EASY HOUSE" class="h-10 w-auto bg-white rounded-lg p-1">
+      <span class="text-white font-bold text-lg tracking-wider">EASY HOUSE</span>
+    </div>
+    <a href="#contact" class="bg-green-500 hover:bg-green-400 text-white px-5 py-2 rounded-full text-sm font-bold transition-colors shadow">
+      LINE無料相談
+    </a>
+  </div>
+</nav>
+
+<!-- ① ファーストビュー -->
+<section id="hero" class="relative min-h-screen flex items-center justify-center overflow-hidden pt-16">
+  <div class="absolute inset-0 bg-gradient-to-br from-navy-dark via-navy to-navy-light"></div>
+  <!-- hero背景画像がある場合は下の行をコメント解除して画像パスを設定 -->
+  <!-- <img src="images/hero.jpg" alt="" class="absolute inset-0 w-full h-full object-cover opacity-30"> -->
+  <div class="relative z-10 text-center px-4 py-24">
+    <img src="images/logo.png" alt="EASY HOUSE" class="h-20 w-auto mx-auto mb-8 bg-white/10 rounded-2xl p-3">
+    <p class="text-gold text-xs font-bold tracking-widest mb-4 uppercase">広島県呉市 ｜ 不動産買います・呉市〜広島県全域</p>
+    <h1 class="text-white text-4xl md:text-6xl font-bold leading-tight mb-6" style="font-family:'Noto Serif JP',serif;">
+      呉から、空き家に<br>新しい命を。
+    </h1>
+    <p class="text-blue-200 text-lg md:text-xl mb-4 leading-relaxed">
+      戸建て・アパート・ビル、<strong class="text-white">EASY HOUSEが買います。</strong><br class="hidden md:block">
+      状態・種類を問わず、まずご相談ください。
+    </p>
+    <p class="text-blue-300 text-sm mb-10">広島県全域対応 ／ 6年・50件以上の実績</p>
+    <a href="#contact" class="inline-block bg-green-500 hover:bg-green-400 text-white font-bold text-xl px-12 py-5 rounded-full shadow-2xl transition-all hover:scale-105">
+      売りたい空き家を相談する（無料）
+    </a>
+    <p class="text-blue-300 text-sm mt-5">強引な営業は一切しません。話を聞くだけでもOKです。</p>
+  </div>
+</section>
+
+<!-- ② 選ばれる理由 -->
+<section id="reasons" class="py-20 bg-cream">
+  <div class="max-w-5xl mx-auto px-4">
+    <p class="text-center text-gold font-bold tracking-widest text-xs mb-3 uppercase">Why Easy House</p>
+    <h2 class="text-center text-3xl md:text-4xl font-bold text-navy mb-16" style="font-family:'Noto Serif JP',serif;">
+      EASY HOUSEが選ばれる理由
+    </h2>
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="bg-white rounded-2xl p-8 shadow-md text-center hover:shadow-xl transition-shadow">
+        <div class="text-5xl mb-5">📍</div>
+        <h3 class="text-xl font-bold text-navy mb-3">地元密着</h3>
+        <p class="text-gray-600 leading-relaxed text-sm">呉市・広島県の現場を知り尽くした目線で対応。地元だからこそわかる事情があります。</p>
+      </div>
+      <div class="bg-white rounded-2xl p-8 shadow-md text-center hover:shadow-xl transition-shadow">
+        <div class="text-5xl mb-5">🏠</div>
+        <h3 class="text-xl font-bold text-navy mb-3">種類・状態を問わず買います</h3>
+        <p class="text-gray-600 leading-relaxed text-sm">戸建て・アパート・ビル・状態の良い物件も対応。他社に断られた物件でも大丈夫です。</p>
+      </div>
+      <div class="bg-white rounded-2xl p-8 shadow-md text-center hover:shadow-xl transition-shadow">
+        <div class="text-5xl mb-5">🤝</div>
+        <h3 class="text-xl font-bold text-navy mb-3">直接購入でスムーズ</h3>
+        <p class="text-gray-600 leading-relaxed text-sm">仲介なし・EASY HOUSEが直接お買いします。相談から購入まで、スピーディーに対応します。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ③ お困りごと -->
+<section id="problems" class="py-20 bg-navy">
+  <div class="max-w-4xl mx-auto px-4">
+    <p class="text-center text-gold font-bold tracking-widest text-xs mb-3 uppercase">Problems</p>
+    <h2 class="text-center text-3xl md:text-4xl font-bold text-white mb-4" style="font-family:'Noto Serif JP',serif;">
+      その空き家、売れずに困っていませんか？
+    </h2>
+    <p class="text-center text-blue-200 mb-12 text-sm">空き家を手放したいオーナー様のお悩みに、私たちは真剣に向き合います。</p>
+    <div class="grid md:grid-cols-2 gap-4">
+      <div class="bg-white/10 rounded-xl p-6 flex items-start gap-4">
+        <span class="text-gold text-xl mt-0.5">✓</span>
+        <p class="text-white leading-relaxed">「何年も売り出しているのに、買い手が見つからない」</p>
+      </div>
+      <div class="bg-white/10 rounded-xl p-6 flex items-start gap-4">
+        <span class="text-gold text-xl mt-0.5">✓</span>
+        <p class="text-white leading-relaxed">「業者に見せたら"難しい"と断られてしまった」</p>
+      </div>
+      <div class="bg-white/10 rounded-xl p-6 flex items-start gap-4">
+        <span class="text-gold text-xl mt-0.5">✓</span>
+        <p class="text-white leading-relaxed">「固定資産税を払い続けるのがつらくなってきた」</p>
+      </div>
+      <div class="bg-white/10 rounded-xl p-6 flex items-start gap-4">
+        <span class="text-gold text-xl mt-0.5">✓</span>
+        <p class="text-white leading-relaxed">「遠方に住んでいて管理が行き届かない」</p>
+      </div>
+      <div class="bg-white/10 rounded-xl p-6 flex items-start gap-4 md:col-span-2">
+        <span class="text-gold text-xl mt-0.5">✓</span>
+        <p class="text-white leading-relaxed">「親が残した家、誰かに引き取ってもらえないだろうか…」</p>
+      </div>
+    </div>
+    <div class="text-center mt-12">
+      <p class="text-blue-200 text-lg mb-6">その空き家、EASY HOUSEが買います。</p>
+      <a href="#contact" class="inline-block bg-green-500 hover:bg-green-400 text-white font-bold text-lg px-10 py-4 rounded-full shadow-xl transition-all hover:scale-105">
+        売りたい空き家を相談する（無料）
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ④ ご相談の流れ -->
+<section id="flow" class="py-20 bg-white">
+  <div class="max-w-5xl mx-auto px-4">
+    <p class="text-center text-gold font-bold tracking-widest text-xs mb-3 uppercase">Flow</p>
+    <h2 class="text-center text-3xl md:text-4xl font-bold text-navy mb-16" style="font-family:'Noto Serif JP',serif;">
+      ご相談の流れ
+    </h2>
+    <div class="grid md:grid-cols-4 gap-8">
+      <div class="text-center">
+        <div class="bg-navy text-white rounded-full w-16 h-16 flex items-center justify-center text-2xl font-bold mx-auto mb-4 shadow-lg">1</div>
+        <h3 class="font-bold text-navy mb-2">LINEでご連絡</h3>
+        <p class="text-gray-500 text-sm leading-relaxed">まずはお気軽にメッセージを。写真や状況をお送りください。</p>
+      </div>
+      <div class="text-center">
+        <div class="bg-navy text-white rounded-full w-16 h-16 flex items-center justify-center text-2xl font-bold mx-auto mb-4 shadow-lg">2</div>
+        <h3 class="font-bold text-navy mb-2">現地確認・ヒアリング</h3>
+        <p class="text-gray-500 text-sm leading-relaxed">実際に物件を拝見します。費用は一切かかりません。</p>
+      </div>
+      <div class="text-center">
+        <div class="bg-navy text-white rounded-full w-16 h-16 flex items-center justify-center text-2xl font-bold mx-auto mb-4 shadow-lg">3</div>
+        <h3 class="font-bold text-navy mb-2">購入のご提案</h3>
+        <p class="text-gray-500 text-sm leading-relaxed">EASY HOUSEが直接購入します。条件・金額をご提示します。</p>
+      </div>
+      <div class="text-center">
+        <div class="bg-navy text-white rounded-full w-16 h-16 flex items-center justify-center text-2xl font-bold mx-auto mb-4 shadow-lg">4</div>
+        <h3 class="font-bold text-navy mb-2">引き渡し・スッキリ解決</h3>
+        <p class="text-gray-500 text-sm leading-relaxed">手続き完了で長年の悩みがスッキリ解消。空き家が生まれ変わります。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ⑤ お客様との物語 -->
+<section id="story" class="py-20 bg-cream">
+  <div class="max-w-3xl mx-auto px-4">
+    <p class="text-center text-gold font-bold tracking-widest text-xs mb-3 uppercase">Story</p>
+    <h2 class="text-center text-3xl md:text-4xl font-bold text-navy mb-12" style="font-family:'Noto Serif JP',serif;">
+      お客様との物語
+    </h2>
+    <div class="bg-white rounded-2xl p-8 md:p-12 shadow-lg">
+      <p class="text-gold font-bold text-lg mb-6">「何年もかけて、やっと解決できた」</p>
+      <p class="text-gray-700 leading-relaxed text-base mb-5">
+        長年、物件が売れずに苦しんでいたオーナー様がいらっしゃいました。何社もの業者に相談しても動きが出ず、何年もの間、その物件のことが頭から離れない日々が続いていたそうです。
+      </p>
+      <p class="text-gray-700 leading-relaxed text-base mb-5">
+        EASY HOUSEにご相談いただき、私たちが購入の決断をした瞬間——「長年の重荷がようやく降りた」とおっしゃって、涙を流してくださいました。
+      </p>
+      <div class="border-l-4 border-gold pl-6 mt-8">
+        <p class="text-navy font-bold leading-relaxed">
+          空き家は、オーナー様にとって大きな心の重荷です。<br>
+          私たちはその重荷を、一緒に降ろしたいと思っています。
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ⑥ ビフォーアフター -->
+<section id="works" class="py-20 bg-white">
+  <div class="max-w-5xl mx-auto px-4">
+    <p class="text-center text-gold font-bold tracking-widest text-xs mb-3 uppercase">Before &amp; After</p>
+    <h2 class="text-center text-3xl md:text-4xl font-bold text-navy mb-4" style="font-family:'Noto Serif JP',serif;">
+      ビフォーアフター
+    </h2>
+    <p class="text-center text-gray-500 text-sm mb-12">写真をクリックすると詳細が見られます</p>
+    <div class="grid md:grid-cols-2 gap-8">
+      <!-- 物件1 -->
+      <div class="cursor-pointer group" onclick="openModal('modal1')">
+        <div class="bg-gray-100 rounded-2xl overflow-hidden shadow-md group-hover:shadow-xl transition-all group-hover:-translate-y-1">
+          <div class="relative">
+            <img src="images/before1.jpg" alt="物件1 ビフォー" class="w-full h-64 object-cover" onerror="this.style.background='#ccc';this.alt='画像読み込みエラー: before1.jpg'">
+            <span class="absolute top-3 left-3 bg-gray-900/75 text-white text-xs font-bold px-3 py-1 rounded-full">BEFORE</span>
+          </div>
+          <div class="p-5">
+            <h3 class="font-bold text-navy">戸建て再生 No.1</h3>
+            <p class="text-gray-400 text-sm mt-1">タップして詳細を見る →</p>
+          </div>
+        </div>
+      </div>
+      <!-- 物件2 -->
+      <div class="cursor-pointer group" onclick="openModal('modal2')">
+        <div class="bg-gray-100 rounded-2xl overflow-hidden shadow-md group-hover:shadow-xl transition-all group-hover:-translate-y-1">
+          <div class="relative">
+            <img src="images/before2.jpg" alt="物件2 ビフォー" class="w-full h-64 object-cover" onerror="this.style.background='#ccc';this.alt='画像読み込みエラー: before2.jpg'">
+            <span class="absolute top-3 left-3 bg-gray-900/75 text-white text-xs font-bold px-3 py-1 rounded-full">BEFORE</span>
+          </div>
+          <div class="p-5">
+            <h3 class="font-bold text-navy">戸建て再生 No.2</h3>
+            <p class="text-gray-400 text-sm mt-1">タップして詳細を見る →</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- モーダル1 -->
+<div id="modal1" class="modal-overlay" onclick="closeModalOnOverlay(event, 'modal1')">
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeModal('modal1')">✕</button>
+    <h3 class="text-xl font-bold text-navy mb-6">戸建て再生 No.1</h3>
+    <div class="grid md:grid-cols-2 gap-4 mb-6">
+      <div>
+        <p class="text-xs text-gray-400 font-bold mb-2 tracking-widest">BEFORE</p>
+        <img src="images/before1.jpg" alt="ビフォー" class="w-full rounded-lg">
+      </div>
+      <div>
+        <p class="text-xs text-gray-400 font-bold mb-2 tracking-widest">AFTER</p>
+        <img src="images/after1.jpg" alt="アフター" class="w-full rounded-lg">
+      </div>
+    </div>
+    <p class="text-gray-600 leading-relaxed text-sm">仲間と共にDIYで再生した戸建て物件です。古い和室を現代的な居住空間へリノベーションしました。</p>
+  </div>
+</div>
+
+<!-- モーダル2 -->
+<div id="modal2" class="modal-overlay" onclick="closeModalOnOverlay(event, 'modal2')">
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeModal('modal2')">✕</button>
+    <h3 class="text-xl font-bold text-navy mb-6">戸建て再生 No.2</h3>
+    <div class="grid md:grid-cols-2 gap-4 mb-6">
+      <div>
+        <p class="text-xs text-gray-400 font-bold mb-2 tracking-widest">BEFORE</p>
+        <img src="images/before2.jpg" alt="ビフォー" class="w-full rounded-lg">
+      </div>
+      <div>
+        <p class="text-xs text-gray-400 font-bold mb-2 tracking-widest">AFTER</p>
+        <img src="images/after2.jpg" alt="アフター" class="w-full rounded-lg">
+      </div>
+    </div>
+    <p class="text-gray-600 leading-relaxed text-sm">個性的な内装を活かしながら、快適な居住空間へと再生した戸建て物件です。</p>
+  </div>
+</div>
+
+<!-- ⑦ 想い -->
+<section id="message" class="py-24 bg-navy-dark text-white text-center">
+  <div class="max-w-3xl mx-auto px-4">
+    <p class="text-gold font-bold tracking-widest text-xs mb-6 uppercase">Our Mission</p>
+    <h2 class="text-4xl md:text-5xl font-bold leading-tight mb-8" style="font-family:'Noto Serif JP',serif;">
+      空き家は、<br>ゴミじゃない。
+    </h2>
+    <p class="text-blue-200 text-lg leading-relaxed mb-6">
+      まだ生きられる家が、広島にはたくさんあります。<br>
+      私たちは10人以上の仲間と一緒に、その家に新しい価値を吹き込んでいます。
+    </p>
+    <p class="text-blue-200 text-lg leading-relaxed mb-12">
+      ボロボロでも、長年放置されていても、<br>
+      「もう無理」と思わないでください。<br>
+      あなたの空き家に、もう一度命を灯すために私たちがいます。
+    </p>
+    <a href="#contact" class="inline-block bg-green-500 hover:bg-green-400 text-white font-bold text-lg px-10 py-4 rounded-full shadow-xl transition-all hover:scale-105">
+      無料で相談してみる
+    </a>
+  </div>
+</section>
+
+<!-- ⑧ プロフィール -->
+<section id="profile" class="py-20 bg-cream">
+  <div class="max-w-4xl mx-auto px-4">
+    <p class="text-center text-gold font-bold tracking-widest text-xs mb-3 uppercase">Profile</p>
+    <h2 class="text-center text-3xl md:text-4xl font-bold text-navy mb-12" style="font-family:'Noto Serif JP',serif;">
+      プロフィール
+    </h2>
+    <div class="bg-white rounded-2xl p-8 md:p-12 shadow-lg flex flex-col md:flex-row gap-8 items-center">
+      <img src="images/profile.jpg" alt="吉原翼" class="w-48 h-48 rounded-full object-cover shadow-lg flex-shrink-0">
+      <div>
+        <h3 class="text-2xl font-bold text-navy mb-1">吉原 翼</h3>
+        <p class="text-gold font-bold mb-5">EASY HOUSE合同会社 代表</p>
+        <p class="text-gray-700 leading-relaxed mb-4">
+          広島県呉市在住。DIYと空き家再生に情熱を注ぎ、現在までに6年間・50件以上の空き家再生に携わってきました。電気工事士・ガス溶接・危険物取扱者など幅広い資格を保有し、自ら現場に入る実践派です。
+        </p>
+        <p class="text-gray-700 leading-relaxed">
+          「空き家で困っている人の力になりたい」という想いで、10人以上の仲間と共に日々現場に立ちながら、オーナー様のご相談にも丁寧に向き合っています。
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ⑨ 権威性・資格 -->
+<section id="credentials" class="py-20 bg-white">
+  <div class="max-w-5xl mx-auto px-4">
+    <p class="text-center text-gold font-bold tracking-widest text-xs mb-3 uppercase">Credentials</p>
+    <h2 class="text-center text-3xl md:text-4xl font-bold text-navy mb-12" style="font-family:'Noto Serif JP',serif;">
+      実績・資格
+    </h2>
+    <div class="grid md:grid-cols-3 gap-6 mb-12">
+      <div class="text-center bg-cream rounded-2xl p-8">
+        <p class="text-5xl font-bold text-navy mb-2">6<span class="text-2xl">年</span></p>
+        <p class="text-gray-500 text-sm">空き家再生の経験</p>
+      </div>
+      <div class="text-center bg-cream rounded-2xl p-8">
+        <p class="text-5xl font-bold text-navy mb-2">50<span class="text-2xl">件以上</span></p>
+        <p class="text-gray-500 text-sm">対応実績</p>
+      </div>
+      <div class="text-center bg-cream rounded-2xl p-8">
+        <p class="text-5xl font-bold text-navy mb-2">10<span class="text-2xl">名以上</span></p>
+        <p class="text-gray-500 text-sm">のチームで対応</p>
+      </div>
+    </div>
+    <h3 class="text-center font-bold text-navy text-lg mb-6">保有資格・免許</h3>
+    <div class="grid md:grid-cols-2 gap-3 max-w-2xl mx-auto">
+      <div class="flex items-center gap-3 bg-cream rounded-lg p-4">
+        <span class="text-gold font-bold">✓</span>
+        <span class="text-gray-700 text-sm">第二種電気工事士</span>
+      </div>
+      <div class="flex items-center gap-3 bg-cream rounded-lg p-4">
+        <span class="text-gold font-bold">✓</span>
+        <span class="text-gray-700 text-sm">ガス溶接作業者</span>
+      </div>
+      <div class="flex items-center gap-3 bg-cream rounded-lg p-4">
+        <span class="text-gold font-bold">✓</span>
+        <span class="text-gray-700 text-sm">乙種危険物取扱者（第4類）</span>
+      </div>
+      <div class="flex items-center gap-3 bg-cream rounded-lg p-4">
+        <span class="text-gold font-bold">✓</span>
+        <span class="text-gray-700 text-sm">低圧電気取扱業務 特別教育</span>
+      </div>
+      <div class="flex items-center gap-3 bg-cream rounded-lg p-4">
+        <span class="text-gold font-bold">✓</span>
+        <span class="text-gray-700 text-sm">高圧電気取扱業務 特別教育</span>
+      </div>
+      <div class="flex items-center gap-3 bg-cream rounded-lg p-4">
+        <span class="text-gold font-bold">✓</span>
+        <span class="text-gray-700 text-sm">フルハーネス型墜落制止用器具 特別教育</span>
+      </div>
+      <div class="flex items-center gap-3 bg-cream rounded-lg p-4">
+        <span class="text-gold font-bold">✓</span>
+        <span class="text-gray-700 text-sm">高所作業車 特別教育</span>
+      </div>
+      <div class="flex items-center gap-3 bg-cream rounded-lg p-4">
+        <span class="text-gold font-bold">✓</span>
+        <span class="text-gray-700 text-sm">自由研削砥石 特別教育</span>
+      </div>
+      <div class="flex items-center gap-3 bg-cream rounded-lg p-4">
+        <span class="text-gold font-bold">✓</span>
+        <span class="text-gray-700 text-sm">酸素欠乏危険作業 特別教育</span>
+      </div>
+      <div class="flex items-center gap-3 bg-cream rounded-lg p-4">
+        <span class="text-gold font-bold">✓</span>
+        <span class="text-gray-700 text-sm">足場の組立等作業従事者 特別教育</span>
+      </div>
+      <div class="flex items-center gap-3 bg-cream rounded-lg p-4">
+        <span class="text-gold font-bold">✓</span>
+        <span class="text-gray-700 text-sm">小型車両系（整地等）</span>
+      </div>
+      <div class="flex items-center gap-3 bg-cream rounded-lg p-4">
+        <span class="text-gold font-bold">✓</span>
+        <span class="text-gray-700 text-sm">有機溶剤取扱業務従事者</span>
+      </div>
+      <div class="flex items-center gap-3 bg-cream rounded-lg p-4 md:col-span-2 justify-center">
+        <span class="text-gold font-bold">✓</span>
+        <span class="text-gray-700 text-sm">第一種普通自動車運転免許</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ⑩ 対応エリア -->
+<section id="area" class="py-20 bg-cream">
+  <div class="max-w-4xl mx-auto px-4">
+    <p class="text-center text-gold font-bold tracking-widest text-xs mb-3 uppercase">Area</p>
+    <h2 class="text-center text-3xl md:text-4xl font-bold text-navy mb-4" style="font-family:'Noto Serif JP',serif;">
+      対応エリア
+    </h2>
+    <p class="text-center text-gray-500 text-sm mb-10">呉市を中心に、広島県全域対応しています。<br>まずはご相談ください。</p>
+    <div class="rounded-2xl overflow-hidden shadow-lg">
+      <iframe
+        src="https://maps.google.com/maps?q=%E5%BA%83%E5%B3%B6%E7%9C%8C%E5%91%89%E5%B8%82%E6%9D%B1%E7%95%911-7-7&output=embed"
+        width="100%"
+        height="400"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ⑪ 料金 -->
+<section id="price" class="py-20 bg-navy">
+  <div class="max-w-3xl mx-auto px-4 text-center">
+    <p class="text-gold font-bold tracking-widest text-xs mb-3 uppercase">Price</p>
+    <h2 class="text-3xl md:text-4xl font-bold text-white mb-12" style="font-family:'Noto Serif JP',serif;">
+      料金について
+    </h2>
+    <div class="bg-white/10 rounded-2xl p-10 mb-8">
+      <p class="text-gold text-7xl font-bold mb-3">¥0</p>
+      <p class="text-white text-2xl font-bold mb-5">初回相談　完全無料</p>
+      <p class="text-blue-200 leading-relaxed">
+        現地確認・ヒアリング・プランのご提案まで、すべて無料です。<br>
+        「話を聞いてほしいだけ」でも大歓迎。<br>
+        強引な勧誘は一切しませんのでご安心ください。
+      </p>
+    </div>
+    <a href="#contact" class="inline-block bg-green-500 hover:bg-green-400 text-white font-bold text-lg px-10 py-4 rounded-full shadow-xl transition-all hover:scale-105">
+      無料で相談してみる
+    </a>
+  </div>
+</section>
+
+<!-- ⑫ よくある質問 -->
+<section id="faq" class="py-20 bg-white">
+  <div class="max-w-3xl mx-auto px-4">
+    <p class="text-center text-gold font-bold tracking-widest text-xs mb-3 uppercase">FAQ</p>
+    <h2 class="text-center text-3xl md:text-4xl font-bold text-navy mb-12" style="font-family:'Noto Serif JP',serif;">
+      よくある質問
+    </h2>
+    <div class="space-y-4">
+      <details class="bg-cream rounded-xl p-6">
+        <summary class="font-bold text-navy cursor-pointer flex justify-between items-center">
+          築年数がかなり古い・ボロボロでも買ってもらえますか？
+          <span class="text-gold faq-icon ml-4 flex-shrink-0">＋</span>
+        </summary>
+        <p class="text-gray-600 mt-4 leading-relaxed text-sm">はい、築年数・状態は問いません。むしろ「古くて誰も手を付けられない」物件が得意です。まずはご連絡ください。</p>
+      </details>
+      <details class="bg-cream rounded-xl p-6">
+        <summary class="font-bold text-navy cursor-pointer flex justify-between items-center">
+          他の不動産会社に断られた物件でも大丈夫ですか？
+          <span class="text-gold faq-icon ml-4 flex-shrink-0">＋</span>
+        </summary>
+        <p class="text-gray-600 mt-4 leading-relaxed text-sm">大丈夫です。EASY HOUSEがこれまで購入してきた物件の多くが「難しい」と言われたものです。諦める前にご相談ください。</p>
+      </details>
+      <details class="bg-cream rounded-xl p-6">
+        <summary class="font-bold text-navy cursor-pointer flex justify-between items-center">
+          相談だけでも大丈夫ですか？
+          <span class="text-gold faq-icon ml-4 flex-shrink-0">＋</span>
+        </summary>
+        <p class="text-gray-600 mt-4 leading-relaxed text-sm">もちろんです。「まだ売るか決めていない」「話だけ聞きたい」という段階から大歓迎です。強引な勧誘は一切しません。</p>
+      </details>
+      <details class="bg-cream rounded-xl p-6">
+        <summary class="font-bold text-navy cursor-pointer flex justify-between items-center">
+          遠方に住んでいて物件の管理ができていません。それでも大丈夫ですか？
+          <span class="text-gold faq-icon ml-4 flex-shrink-0">＋</span>
+        </summary>
+        <p class="text-gray-600 mt-4 leading-relaxed text-sm">はい。現地確認はEASY HOUSEが行いますので、遠方の方でもご安心ください。広島県内であれば対応可能です。</p>
+      </details>
+      <details class="bg-cream rounded-xl p-6">
+        <summary class="font-bold text-navy cursor-pointer flex justify-between items-center">
+          仲介手数料はかかりますか？
+          <span class="text-gold faq-icon ml-4 flex-shrink-0">＋</span>
+        </summary>
+        <p class="text-gray-600 mt-4 leading-relaxed text-sm">EASY HOUSEが直接購入するため、仲介会社を通しません。詳しくはLINEでご相談ください。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ⑬ Instagram -->
+<section id="sns" class="py-20 bg-cream">
+  <div class="max-w-3xl mx-auto px-4 text-center">
+    <p class="text-gold font-bold tracking-widest text-xs mb-3 uppercase">Instagram</p>
+    <h2 class="text-3xl md:text-4xl font-bold text-navy mb-4" style="font-family:'Noto Serif JP',serif;">
+      再生の様子を発信中
+    </h2>
+    <p class="text-gray-500 text-sm mb-8">InstagramでDIY再生の現場の様子をリアルタイムで発信しています。<br>フォローしてぜひご覧ください。</p>
+    <a href="https://www.instagram.com/tbsa112/" target="_blank" rel="noopener noreferrer"
+       class="inline-flex items-center gap-3 bg-gradient-to-r from-purple-600 to-pink-500 text-white font-bold text-lg px-10 py-4 rounded-full shadow-xl transition-all hover:scale-105">
+      <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+      </svg>
+      @tbsa112 をフォローする
+    </a>
+  </div>
+</section>
+
+<!-- ⑭ お問い合わせ -->
+<section id="contact" class="py-24 bg-navy text-white text-center">
+  <div class="max-w-2xl mx-auto px-4">
+    <p class="text-gold font-bold tracking-widest text-xs mb-3 uppercase">Contact</p>
+    <h2 class="text-3xl md:text-4xl font-bold mb-4" style="font-family:'Noto Serif JP',serif;">
+      売りたい空き家、<br>EASY HOUSEが買います。
+    </h2>
+    <p class="text-blue-200 mb-10 leading-relaxed text-sm md:text-base">
+      「売れなかった」「断られた」そんな物件でも大丈夫です。<br>
+      LINEでお気軽にメッセージをください。<br>
+      強引な勧誘は一切しません。
+    </p>
+    <div class="bg-white/10 rounded-2xl p-8 mb-6 inline-block">
+      <img src="images/line-qr.png" alt="LINE QRコード" class="w-48 h-48 mx-auto mb-4 rounded-xl bg-white p-2">
+      <p class="text-white font-bold text-lg mb-1">LINEでお問い合わせ</p>
+      <p class="text-blue-300 text-xs">QRコードを読み取ってお友達追加してください</p>
+    </div>
+    <p class="text-blue-300 text-sm">初回相談 完全無料 ／ 営業時間内に順次ご返信します</p>
+  </div>
+</section>
+
+<!-- フッター -->
+<footer class="bg-navy-dark text-blue-400 py-10 text-sm">
+  <div class="max-w-5xl mx-auto px-4">
+    <div class="flex flex-col md:flex-row justify-between items-center gap-4 mb-6">
+      <div class="flex items-center gap-3">
+        <img src="images/logo.png" alt="EASY HOUSE" class="h-8 w-auto bg-white/10 rounded p-0.5">
+        <span class="text-white font-bold">EASY HOUSE合同会社</span>
+      </div>
+      <nav class="flex flex-wrap justify-center gap-4 md:gap-6 text-xs">
+        <a href="#reasons" class="hover:text-white transition-colors">選ばれる理由</a>
+        <a href="#works" class="hover:text-white transition-colors">ビフォーアフター</a>
+        <a href="#profile" class="hover:text-white transition-colors">プロフィール</a>
+        <a href="#faq" class="hover:text-white transition-colors">よくある質問</a>
+        <a href="#contact" class="hover:text-white transition-colors">お問い合わせ</a>
+      </nav>
+    </div>
+    <div class="border-t border-white/10 pt-6 text-xs text-blue-500 space-y-1">
+      <p><strong class="text-blue-300">事業者情報</strong>　EASY HOUSE合同会社　代表：吉原 翼</p>
+      <p>所在地：広島県呉市東畑1-7-7　／　メール：easyhouseyoshihara@gmail.com</p>
+      <p class="mt-4 text-center text-blue-600">© 2024 EASY HOUSE合同会社 All Rights Reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  function openModal(id) {
+    document.getElementById(id).classList.add('active');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeModal(id) {
+    document.getElementById(id).classList.remove('active');
+    document.body.style.overflow = '';
+  }
+  function closeModalOnOverlay(event, id) {
+    if (event.target === document.getElementById(id)) closeModal(id);
+  }
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape') {
+      document.querySelectorAll('.modal-overlay.active').forEach(function(m) {
+        m.classList.remove('active');
+        document.body.style.overflow = '';
+      });
+    }
+  });
+</script>
+</body>
+</html>
